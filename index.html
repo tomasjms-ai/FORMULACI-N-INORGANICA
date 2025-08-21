@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Interactivo de Formulación Inorgánica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <header>
+            <h1>Curso de Formulación Inorgánica</h1>
+            <p>1º de Bachillerato - Física y Química</p>
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            <p id="progress-text">Progreso: 0%</p>
+        </header>
+
+        <main id="main-content">
+            <h2 id="module-title"></h2>
+            <div id="module-summary"></div>
+            
+            <div id="quiz-container" class="hidden">
+                <h3>Test de Autoevaluación</h3>
+                <div id="quiz-questions"></div>
+                <button id="submit-quiz-btn">Corregir Test</button>
+                <div id="quiz-results"></div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="start-quiz-btn">Empezar Test</button>
+            <div id="navigation-buttons">
+                <button id="prev-btn" disabled>Anterior</button>
+                <button id="next-btn">Siguiente</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
